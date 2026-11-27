@@ -1,20 +1,21 @@
 # Student Grade Management System
 
-A web-based Student Grade Management System built using Python and Streamlit. It helps manage student records, marks, grades, performance analytics, and reports.
+A Student Grade Management System built using Python and Streamlit to manage student records, marks, grades, academic performance, and reports.
 
 ## Features
 
-- Admin login
+- Admin Login
 - Dashboard with student statistics
 - Add student records
-- Search students
+- Search and view student details
 - Update student marks
 - Delete student records
+- Automatic percentage calculation
 - Automatic grade calculation
-- Student ranking
-- Subject-wise performance analysis
-- Grade distribution chart
-- Download reports in CSV and Excel format
+- Grade distribution analysis
+- Subject average analysis
+- Top 5 students
+- Export reports in CSV and Excel formats
 
 ## Technologies Used
 
@@ -32,9 +33,9 @@ A web-based Student Grade Management System built using Python and Streamlit. It
 - Science
 - Computer Science
 
-## Grade System
+## Grading System
 
-| Marks | Grade |
+| Percentage | Grade |
 |---|---|
 | 90–100 | A+ |
 | 80–89 | A |
@@ -43,21 +44,68 @@ A web-based Student Grade Management System built using Python and Streamlit. It
 | 50–59 | D |
 | Below 50 | F |
 
+## Project Structure
+
+student-grade-management-system/
+
+- app.py
+- main.py
+- README.md
+- requirements.txt
+- .gitignore
+- screenshots/
+
 ## Installation
 
-1. Clone this repository.
-2. Install the required packages:
+Clone the repository:
 
-   `pip install -r requirements.txt`
+    git clone https://github.com/venkateshprasath-glitch/student-grade-management-system.git
 
-3. Run the application:
+Navigate to the project folder:
 
-   `python -m streamlit run app.py`
+    cd student-grade-management-system
 
-## Project Purpose
+Install the dependencies:
 
-This project was developed to practice Python programming, data management, web application development, and data visualization.
+    py -m pip install -r requirements.txt
+
+## Run the Application
+
+    py -m streamlit run app.py
+
+The application will open in your browser.
+
+## Login
+
+Default administrator credentials:
+
+- Username: admin
+- Password: admin123
+
+Change the default credentials before deploying the application publicly.
+
+## Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Add Student
+
+![Add Student](screenshots/add_student.png)
+
+### Student Records
+
+![Student Records](screenshots/student_records.png)
+
+### Reports
+
+![Reports](screenshots/reports.png)
+
+## Purpose
+
+This project was developed to practice Python programming, data handling, web application development, database-style record management, data visualization, and report generation.
 
 ## Author
 
-Student Project – Student Grade Management System
+Venkatesh Prasath
