@@ -88,19 +88,19 @@ Change the default credentials before deploying the application publicly.
 
 ### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### Add Student
 
-![Add Student](screenshots/add_student.png)
+![Add Student](add_student.png)
 
 ### Student Records
 
-![Student Records](screenshots/student_records.png)
+![Student Records](student_records.png)
 
 ### Reports
 
-![Reports](screenshots/reports.png)
+![Reports](reports.png)
 
 ## Purpose
 
